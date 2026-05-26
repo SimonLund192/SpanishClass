@@ -1,0 +1,3 @@
+ALTER TABLE user_lesson_progress
+  ADD COLUMN IF NOT EXISTS correct_count   INT NOT NULL DEFAULT 0,
+  ADD COLUMN IF NOT EXISTS total_exercises INT NOT NULL DEFAULT 0;

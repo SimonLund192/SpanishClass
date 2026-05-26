@@ -1,0 +1,3 @@
+DROP TABLE IF EXISTS vocabulary;
+DROP TABLE IF EXISTS lessons;
+DROP TYPE IF EXISTS lesson_type;
